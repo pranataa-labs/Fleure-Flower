@@ -1,5 +1,7 @@
 # 🌸 Fleure Flower - Premium Florist E-Commerce
 
+[`laravel`](https://github.com/topics/laravel) • [`tailwind`](https://github.com/topics/tailwind) • [`midtrans`](https://github.com/topics/midtrans) • [`ecommerce`](https://github.com/topics/ecommerce) • [`florist`](https://github.com/topics/florist) • [`google-oauth`](https://github.com/topics/google-oauth) • [`shadcn-admin`](https://github.com/topics/shadcn-admin) • [`blade`](https://github.com/topics/blade) • [`mysql`](https://github.com/topics/mysql)
+
 ![Laravel](https://img.shields.io/badge/Laravel-13.x-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
 ![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-v4-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
